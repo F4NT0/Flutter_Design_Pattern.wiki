@@ -16,15 +16,15 @@
 * Após baixado, siga a instalação padrão clicando em Next até chegar no Install
 * Após instalado, vai seguindo em next até a parte das licenças:
 
-![](images\licencas_android.png")
+<img src="https://github.com/F4NT0/Flutter_Design_Pattern/wiki/images\licencas_android.png">
 
 * Deixe ele instalar todos os componentes necessários
 
-<img src="images\instalando_componentes.png">
+<img src="https://github.com/F4NT0/Flutter_Design_Pattern/wiki/images\instalando_componentes.png">
 
 * Depois de instalado tudo ele chega nessa tela inicial
 
-<img src="images\pagina_inicial.png">
+<img src="https://github.com/F4NT0/Flutter_Design_Pattern/wiki/images\pagina_inicial.png">
 
 
 ### Baixando o SDK do Flutter e configurando o Path
@@ -39,25 +39,25 @@ caso não tenha o diretório src, crie como abaixo
 
 extraia tudo do .zip com o nome da pasta como flutter.
 
-<img src="images\criando_src.png">
+<img src="https://github.com/F4NT0/Flutter_Design_Pattern/wiki/images\criando_src.png">
 
 Acesse as variaveis de sistemas
 
-<img src="images\editar_variaveis_find.png">
+<img src="https://github.com/F4NT0/Flutter_Design_Pattern/wiki/images\editar_variaveis_find.png">
 
-<img src="images\acessar_variaveis_ambiente.png">
+<img src="https://github.com/F4NT0/Flutter_Design_Pattern/wiki/images\acessar_variaveis_ambiente.png">
 
-<img src="images\editando_path.png">
+<img src="https://github.com/F4NT0/Flutter_Design_Pattern/wiki/images\editando_path.png">
 
-<img src="images\variaveis_clique.png">
+<img src="https://github.com/F4NT0/Flutter_Design_Pattern/wiki/images\variaveis_clique.png">
 
 Coloque no path o caminho do bin do android studio, do Flutter e do dart que vem junto com Flutter.
 
-<img src="images\colocando_variavel_path_flutter.png">
+<img src="https://github.com/F4NT0/Flutter_Design_Pattern/wiki/images\colocando_variavel_path_flutter.png">
 
 Coloque também nas variáveis do sistema o Flutter
 
-<img src="images\colocando_variavel_path_sistema_flutter.png">
+<img src="https://github.com/F4NT0/Flutter_Design_Pattern/wiki/images\colocando_variavel_path_sistema_flutter.png">
 
 Reinicie o Windows
 
@@ -71,7 +71,7 @@ Rode o comando do [**Flutter Doctor**]()
 
 Deve aparecer essas informações:
 
-<img src="images\console_flutter_doctor.png">
+<img src="https://github.com/F4NT0/Flutter_Design_Pattern/wiki/images\console_flutter_doctor.png">
 
 Na imagem acima diz que falta instalar o Google Chrome para desenvolvimento web, visual studio para desenvolvimento no windows e o android sdk
 
