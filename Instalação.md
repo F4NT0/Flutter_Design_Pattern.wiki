@@ -77,3 +77,91 @@ Na imagem acima diz que falta instalar o Google Chrome para desenvolvimento web,
 
 ### Instalando Visual Studio
 
+
+---
+
+## Linux
+
+### Instalando o Android Studio
+
+* Tenha o GIT instalado em seu computador
+* Baixe o Android Studio por esse link: [**Download**](https://developer.android.com/studio/?hl=pt-pt)
+* O android studio vai ser salvo como um arquivo **tar.gz**, para descompactar, utilize os comandos abaixo:
+
+```shell
+# va na pasta onde se encontra o arquivo e rode o seguinte comando
+$ tar xzf android-studio-2021.2.1.16-linux.tar.gz
+# acesse a nova pasta criada
+$ cd android/studio
+# acesse a pasta bin
+$ cd bin
+# execute o arquivo studio.sh
+$ ./studio.sh
+```
+
+* Siga os passos de instalação clicando em **Next** e **Accept** em tudo
+
+![image](https://github.com/F4NT0/Flutter_Design_Pattern/wiki/images/licencas_android.png)
+
+* Deixe ele instalar todos os componentes necessários
+
+![image](https://github.com/F4NT0/Flutter_Design_Pattern/wiki/images/instalando_componentes.png)
+
+* Depois de instalado tudo ele chega nessa tela inicial
+
+![image](https://github.com/F4NT0/Flutter_Design_Pattern/wiki/images/pagina_inicial.png)
+
+### Instalando o Flutter pelo GIT
+
+* Podemos baixar a versão mais estável utilizando o seguinte comando no console
+
+```shell
+$ git clone https://github.com/flutter/flutter.git -b stable
+```
+
+* com isso, iremos pegar a versão mais recente do Flutter, se não é isso o desejado, pode ser baixado uma versão específica pelo [**Site Oficial**](https://docs.flutter.dev/get-started/install/linux)
+
+* coloque o aplicativo do flutter em uma pasta específica, como o [**~/**]()
+
+![image](https://github.com/F4NT0/Flutter_Design_Pattern/wiki/images/install_linux_flutter.png)
+
+* Atualize o Path com o caminho até o diretório do Flutter, colocando no final do arquivo [**~/.bashrc**]()
+
+```shell
+$ export PATH="$PATH:~/flutter/bin"
+```
+
+* pelo VIM
+
+![image](https://github.com/F4NT0/Flutter_Design_Pattern/wiki/images/adicionando_export.png)
+
+* Rode o comando **source** para atualizar o status do arquivo
+
+```shell
+$ source ~/.bashrc
+```
+
+* Para verificar se o path foi atualizado, use o comando echo, vai estar no fim do texto
+
+```shell
+$ echo $PATH
+```
+
+* Coloque o comando [**flutter**]() no console, se aparecer informações
+* Ele vai baixar o Dart e outras dependencias iniciais
+
+![image](https://github.com/F4NT0/Flutter_Design_Pattern/wiki/images/install_dart_linux.png)
+
+* Após baixado as coisas, ele vai mostrar o seguinte quadro
+
+![image](https://github.com/F4NT0/Flutter_Design_Pattern/wiki/images/install_linux_flutter.png)
+
+* Vá até o local onde o Flutter foi instalado e rode o seguinte comando no diretório do Flutter
+
+```shell
+$ flutter doctor
+```
+
+![image](https://github.com/F4NT0/Flutter_Design_Pattern/wiki/images/flutter_doctor_linux.png)
+
+
